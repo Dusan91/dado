@@ -1,0 +1,40 @@
+{
+  "householdId": "00000000-0000-4000-8000-000000000001",
+  "today": "2026-12-10",
+  "timeZone": "Europe/Belgrade",
+  "maskRequest": {
+    "householdId": "00000000-0000-4000-8000-000000000001",
+    "operationId": "00000000-0000-4000-8000-000000000002",
+    "expectedRevision": 7,
+    "kind": "setDayStatus",
+    "payload": {"firstDate": "2026-12-09", "lastDate": "2026-12-09", "status": "kod_oca"}
+  },
+  "maskReceipt": {"revision": 8, "taskIds": [], "firstDate": "2026-12-09", "lastDate": "2026-12-09"},
+  "confirmedDaysAfterMask": [
+    {"date": "2026-12-07", "status": "due", "done": 1, "due": 1},
+    {"date": "2026-12-08", "status": "zero_due", "done": 0, "due": 0},
+    {"date": "2026-12-09", "status": "masked", "done": 0, "due": 0},
+    {"date": "2026-12-10", "status": "due", "done": 1, "due": 2}
+  ],
+  "analyticsTotals": {"done": 2, "due": 3},
+  "rewardRead": {
+    "childKey": "00000000-0000-4000-8000-000000000001",
+    "revision": 8, "today": "2026-12-10", "starDates": ["2026-12-07"], "awardedWeeks": [],
+    "currentStreak": 1, "longestStreak": 1, "successfulDays": 1, "milestones": ["first_day"]
+  },
+  "coldOfflineCacheMiss": {"week": null, "online": false, "pending": {}, "pendingCount": 0, "rejected": null},
+  "outboxRequest": {
+    "householdId": "00000000-0000-4000-8000-000000000001",
+    "operationId": "00000000-0000-4000-8000-000000000003",
+    "taskId": "00000000-0000-4000-8000-000000000004",
+    "date": "2026-12-10", "desired": true, "observedToken": "cell-v1"
+  },
+  "finalCompletionReceipt": {"status": "committed", "value": true, "token": "cell-v2", "revision": 9},
+  "dispatchCasesPerAuthorizedSubscribedDevice": [
+    {"case": "completed before 21:00", "evening": 0, "celebration": 1},
+    {"case": "completed after 21:00", "evening": 1, "celebration": 1},
+    {"case": "masked or zero due", "evening": 0, "celebration": 0},
+    {"case": "complete, undo and complete again before 21:00", "evening": 0, "celebration": 1}
+  ],
+  "click": {"url": "/daily"}
+}

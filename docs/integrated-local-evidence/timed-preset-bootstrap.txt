@@ -1,0 +1,20 @@
+BEGIN
+SET
+DELETE 0
+INSERT 0 1
+SET
+LOCK TABLE
+DO
+DO
+DADO administrator membership verified for household 2179f262-5bac-4ca8-acdf-cc8819d727fc
+CREATE TABLE
+NOTICE:  PASS timed preset delete, immediate cancellation, retained unattempted history
+DO
+SET
+LOCK TABLE
+DO
+DO
+DADO administrator membership verified for household 2179f262-5bac-4ca8-acdf-cc8819d727fc
+DO
+NOTICE:  PASS bootstrap does not recreate or re-enable deleted timed preset; history retained
+ROLLBACK

@@ -1,0 +1,309 @@
+{
+  "packet_hash_scheme": "jcs-sha256-v1",
+  "run_id": "ses_d9b36b399ffed59FoEQh4gZuKi",
+  "target_agent": "Tester",
+  "repository": "/Users/dusanmilenkovic/Desktop/private-projects/dado",
+  "task": "task-final-retest",
+  "scope": "Bounded local retest; not integrated release or security acceptance",
+  "constraints": [
+    "No persistent migrations, grants, worker credentials or real push",
+    "No credential/grant row closed without fresh defensive verification",
+    "Earlier aggregate acceptance not carried forward"
+  ],
+  "status": "PARTIAL_NOT_ACCEPTED",
+  "application_fingerprint": "sha256:2baeb44198ae6ea301053700cf3b03ff2f98278c45f2e77257ea01b60d2bc170",
+  "source_mismatches": [],
+  "validated_at": "2026-12-11T11:13:31.739Z",
+  "expires_at": "2026-12-12T11:13:31.739Z",
+  "evidence": [
+    {
+      "path": "docs/final-retest-evidence/admin-notifications-mounted.json",
+      "sha256": "6d66000c8ba56f5edb2013419fcd32979a63a73bea53406e4c27e3c36effd960"
+    },
+    {
+      "path": "docs/final-retest-evidence/auth-live-integration.json",
+      "sha256": "c49a7b2d4e4cd5cd937c084247f7667281496f61c8b0f5794a911e5e7ad83e67"
+    },
+    {
+      "path": "docs/final-retest-evidence/auth-mounted.json",
+      "sha256": "c3055c29823e1a02611b82a53d4889bb2ccb98d5a83d08650971cf042a02d181"
+    },
+    {
+      "path": "docs/final-retest-evidence/auth-offline-adapters.json",
+      "sha256": "56c4657638b5943e08fa224d246b0046998b39a5d2ad1e932924a732785a3a11"
+    },
+    {
+      "path": "docs/final-retest-evidence/build.txt",
+      "sha256": "77f0ed728fc8a88139c19cb809236174c336a71054d3bd7ee9a2d81cbe1fc9ef"
+    },
+    {
+      "path": "docs/final-retest-evidence/build/assets/AdminAnalytics-B3wZUQq1.css",
+      "sha256": "181079ca54998ec3bee14605c9c072fed2b66c076af5c3a3252a096a8fc6ba48"
+    },
+    {
+      "path": "docs/final-retest-evidence/build/assets/AdminAnalytics-dzf1Dr0Q.js",
+      "sha256": "398f6c8778fd0476f540b33edf62cb5bfca397c413c9983cdad6d4d2a7df58c6"
+    },
+    {
+      "path": "docs/final-retest-evidence/build/assets/dado-logo-Df-fCZWh.png",
+      "sha256": "bc54f9134e727aa2bb00305858974f16a7a11dcb71d8b3008d05d235d9a7e142"
+    },
+    {
+      "path": "docs/final-retest-evidence/build/assets/demoData-DJJFoMg3.js",
+      "sha256": "1b0d28c478d7431c24bec194796d33e1dcaed85a25c94147f44908a122c3e26e"
+    },
+    {
+      "path": "docs/final-retest-evidence/build/assets/index-CUWIZpbt.css",
+      "sha256": "eed246c7e74123b461625cc60a4cbb053dfb1186580bc679d265b9f346572131"
+    },
+    {
+      "path": "docs/final-retest-evidence/build/assets/index-CjXLO-be.js",
+      "sha256": "ae905ab28b07929c51c50590e60e4d42a7ac57fb42618caa3eb600740c95ab28"
+    },
+    {
+      "path": "docs/final-retest-evidence/build/favicon.svg",
+      "sha256": "3092af995fa45c109492d6b6f9f9604ca008b6dd0d2d1b81168bab1f48860f07"
+    },
+    {
+      "path": "docs/final-retest-evidence/build/icon-192.png",
+      "sha256": "93711732eeb27101f6a0b68d5b32061565f806a9b591e14da94486bbd80f7219"
+    },
+    {
+      "path": "docs/final-retest-evidence/build/icon-512.png",
+      "sha256": "eb6936f5d5299fca72b05c5a7847003806574c190b3b8c1fca8ab1298337d7ba"
+    },
+    {
+      "path": "docs/final-retest-evidence/build/index.html",
+      "sha256": "4db0195164c81e60cabe2232c6976e52d954bd0c7502842e95d33d4953e393fa"
+    },
+    {
+      "path": "docs/final-retest-evidence/build/manifest.webmanifest",
+      "sha256": "cae4b9d86736b59c3ac129802f3c50ce22e96638a00247d5ca52c91edf69fd2f"
+    },
+    {
+      "path": "docs/final-retest-evidence/build/mascot.svg",
+      "sha256": "0553bc8a27c3aee6077a775a630ba413d8b93fa0ae6e3585bfe5350e44c075e0"
+    },
+    {
+      "path": "docs/final-retest-evidence/build/service-worker.js",
+      "sha256": "bfe52ff9ca6646115ee8b258f6d8dc98327e4d3172532b47a853343331265a5d"
+    },
+    {
+      "path": "docs/final-retest-evidence/build/splash.svg",
+      "sha256": "4cfbefb6972cb3ba9b47307b075531d611989985632d866ea23048596a6b8058"
+    },
+    {
+      "path": "docs/final-retest-evidence/build/startup-1170x2532.png",
+      "sha256": "7dd40ef13f599aaa77df85e26eebea07d303e8cfb095c559ea2265258b4fdb2c"
+    },
+    {
+      "path": "docs/final-retest-evidence/build/startup-1536x2048.png",
+      "sha256": "de66b8add4706e347264833a0a5940dd1cd24c9784ca76f52d370c857f013fa9"
+    },
+    {
+      "path": "docs/final-retest-evidence/build/startup-2048x1536.png",
+      "sha256": "d64d7b23fb921fa3dfdf4f42e0976df5f86ef1bb6be6386f7303a2bc4915c7eb"
+    },
+    {
+      "path": "docs/final-retest-evidence/build/startup-2532x1170.png",
+      "sha256": "abe29209ba67dd2e91ed2e9bad8c2b351801ac83fc611eadc9d3d5ab5cd68b41"
+    },
+    {
+      "path": "docs/final-retest-evidence/current-migrations/build.txt",
+      "sha256": "dca9e6269d4477a4adde47b5f7f449153e179777c76a982e7663b99a0581cb1f"
+    },
+    {
+      "path": "docs/final-retest-evidence/current-migrations/build/assets/AdminAnalytics-B3wZUQq1.css",
+      "sha256": "181079ca54998ec3bee14605c9c072fed2b66c076af5c3a3252a096a8fc6ba48"
+    },
+    {
+      "path": "docs/final-retest-evidence/current-migrations/build/assets/AdminAnalytics-C590T4pg.js",
+      "sha256": "f61c614176b892ed5b2e4397605985d63d01988f2a47123c09658001ef0a6473"
+    },
+    {
+      "path": "docs/final-retest-evidence/current-migrations/build/assets/dado-logo-Df-fCZWh.png",
+      "sha256": "bc54f9134e727aa2bb00305858974f16a7a11dcb71d8b3008d05d235d9a7e142"
+    },
+    {
+      "path": "docs/final-retest-evidence/current-migrations/build/assets/demoData-CycX3Mp4.js",
+      "sha256": "f5d53f2ae83d0360771563ee46d4884a6c3baa6a52aa63672f64d480606439b5"
+    },
+    {
+      "path": "docs/final-retest-evidence/current-migrations/build/assets/index-DAmFug6p.css",
+      "sha256": "58a3b77d8eaed181b7b348fde717bdea0600cad2eb44cf66cffc4e6364c31ac3"
+    },
+    {
+      "path": "docs/final-retest-evidence/current-migrations/build/assets/index-DRcb0Ot0.js",
+      "sha256": "f270e81c1fd576aa0f568fae7cc123820db27209a510518199497a19e8035db8"
+    },
+    {
+      "path": "docs/final-retest-evidence/current-migrations/build/favicon.svg",
+      "sha256": "3092af995fa45c109492d6b6f9f9604ca008b6dd0d2d1b81168bab1f48860f07"
+    },
+    {
+      "path": "docs/final-retest-evidence/current-migrations/build/icon-192.png",
+      "sha256": "93711732eeb27101f6a0b68d5b32061565f806a9b591e14da94486bbd80f7219"
+    },
+    {
+      "path": "docs/final-retest-evidence/current-migrations/build/icon-512.png",
+      "sha256": "eb6936f5d5299fca72b05c5a7847003806574c190b3b8c1fca8ab1298337d7ba"
+    },
+    {
+      "path": "docs/final-retest-evidence/current-migrations/build/index.html",
+      "sha256": "a4adb85f74f0f403b00f4a89167fa114e802e43f58e0edccb77957e5fdf760cb"
+    },
+    {
+      "path": "docs/final-retest-evidence/current-migrations/build/manifest.webmanifest",
+      "sha256": "cae4b9d86736b59c3ac129802f3c50ce22e96638a00247d5ca52c91edf69fd2f"
+    },
+    {
+      "path": "docs/final-retest-evidence/current-migrations/build/mascot.svg",
+      "sha256": "0553bc8a27c3aee6077a775a630ba413d8b93fa0ae6e3585bfe5350e44c075e0"
+    },
+    {
+      "path": "docs/final-retest-evidence/current-migrations/build/service-worker.js",
+      "sha256": "c402c1c6ff9015ab9a59539424665a7dab6d76927482a1dd2e23e6ece5661095"
+    },
+    {
+      "path": "docs/final-retest-evidence/current-migrations/build/splash.svg",
+      "sha256": "4cfbefb6972cb3ba9b47307b075531d611989985632d866ea23048596a6b8058"
+    },
+    {
+      "path": "docs/final-retest-evidence/current-migrations/build/startup-1170x2532.png",
+      "sha256": "7dd40ef13f599aaa77df85e26eebea07d303e8cfb095c559ea2265258b4fdb2c"
+    },
+    {
+      "path": "docs/final-retest-evidence/current-migrations/build/startup-1536x2048.png",
+      "sha256": "de66b8add4706e347264833a0a5940dd1cd24c9784ca76f52d370c857f013fa9"
+    },
+    {
+      "path": "docs/final-retest-evidence/current-migrations/build/startup-2048x1536.png",
+      "sha256": "d64d7b23fb921fa3dfdf4f42e0976df5f86ef1bb6be6386f7303a2bc4915c7eb"
+    },
+    {
+      "path": "docs/final-retest-evidence/current-migrations/build/startup-2532x1170.png",
+      "sha256": "abe29209ba67dd2e91ed2e9bad8c2b351801ac83fc611eadc9d3d5ab5cd68b41"
+    },
+    {
+      "path": "docs/final-retest-evidence/current-migrations/lint.txt",
+      "sha256": "897d82ecab472d2fa33a43780c9bbd6af99a5b2a40b6efce0151de33bc263c2e"
+    },
+    {
+      "path": "docs/final-retest-evidence/current-migrations/manifest.json",
+      "sha256": "ccf65bb1e51fe4c663ef808b40ba7f3076a4e6461897b09e25d8d458af98ea1b"
+    },
+    {
+      "path": "docs/final-retest-evidence/current-migrations/migration-history.txt",
+      "sha256": "c00304509eeeb69ebcc55a50ab02220d18d8983bd04edc8b54cc2ba66c91f66b"
+    },
+    {
+      "path": "docs/final-retest-evidence/current-migrations/pwa-synthetic.txt",
+      "sha256": "5fc20fff8cbc80eadfca535c0d6a0d61f2fa2f381eb433c0e8899bdfbcba0688"
+    },
+    {
+      "path": "docs/final-retest-evidence/current-migrations/sql-admin_calendar.txt",
+      "sha256": "d4ac10698f677f91b42eae49dd080c8dae290309862f388350277018fd57b10c"
+    },
+    {
+      "path": "docs/final-retest-evidence/current-migrations/sql-analytics.txt",
+      "sha256": "f6f922e0906a348620b9e1489acf5967e9f3cb4120125b268283d6a25ddac95c"
+    },
+    {
+      "path": "docs/final-retest-evidence/current-migrations/sql-device_sessions.txt",
+      "sha256": "58b1e1bafc7a7e18e0c83acafd7ef60491eaffd9ac398e7d6535fc8bb2f5235f"
+    },
+    {
+      "path": "docs/final-retest-evidence/current-migrations/sql-notifications.txt",
+      "sha256": "8227dc0b0bd1987bacba352a21b10c565c8295890023b935cc303e205c82c32e"
+    },
+    {
+      "path": "docs/final-retest-evidence/current-migrations/sql-pairing.txt",
+      "sha256": "232cc95a5a74a0b69b57454678e10ef79d086507d19108107256eec0ad604f7d"
+    },
+    {
+      "path": "docs/final-retest-evidence/current-migrations/sql-schema.txt",
+      "sha256": "33d84df6a68d0d7bb75199e6f570c9753c7c16c5b2d61fd8e6d924444e0c323e"
+    },
+    {
+      "path": "docs/final-retest-evidence/current-migrations/sql-weekly.txt",
+      "sha256": "e7dc59a292bf487b2e4bed272ccfaf788ed579becd5af9e39a5449226d485e4c"
+    },
+    {
+      "path": "docs/final-retest-evidence/current-migrations/typecheck.txt",
+      "sha256": "41ff2ba9cc0c1930500956157619676364056f28f70bfa9ba3c368e93313ffdb"
+    },
+    {
+      "path": "docs/final-retest-evidence/frozen-completion.json",
+      "sha256": "7dadb410d0364d01ac7ca345dc8b7a31a77bcbca377872c6d871e7f8b858fb2b"
+    },
+    {
+      "path": "docs/final-retest-evidence/lint.txt",
+      "sha256": "897d82ecab472d2fa33a43780c9bbd6af99a5b2a40b6efce0151de33bc263c2e"
+    },
+    {
+      "path": "docs/final-retest-evidence/manifest.json",
+      "sha256": "da309ebf3d8e37a885dca7a3e3257311670a4d3d2bc61a01d5fb940a811b952c"
+    },
+    {
+      "path": "docs/final-retest-evidence/migration-history.txt",
+      "sha256": "c00304509eeeb69ebcc55a50ab02220d18d8983bd04edc8b54cc2ba66c91f66b"
+    },
+    {
+      "path": "docs/final-retest-evidence/presentation-mounted-css.json",
+      "sha256": "96c3876cd8c51271237acd33872137f8207aa75c89348d85cc77a37d5b1d8b35"
+    },
+    {
+      "path": "docs/final-retest-evidence/presentation-mounted.json",
+      "sha256": "0e7dc61e92bd6b8fa8395c24397df40bb61f449f34618b2e0d7cf11dcdf2cc53"
+    },
+    {
+      "path": "docs/final-retest-evidence/public-build-security.json",
+      "sha256": "95b113750adbedd126a54f63ef18fe7ce7daa77be74b3e0072938d69ff7f9958"
+    },
+    {
+      "path": "docs/final-retest-evidence/pwa-synthetic.txt",
+      "sha256": "5fc20fff8cbc80eadfca535c0d6a0d61f2fa2f381eb433c0e8899bdfbcba0688"
+    },
+    {
+      "path": "docs/final-retest-evidence/security-defensive.json",
+      "sha256": "f259ba9288bb0bd5a42ef79afafc8defd1c195b0845a5f3c9134f96f52452454"
+    },
+    {
+      "path": "docs/final-retest-evidence/security-effective-grants.txt",
+      "sha256": "c15c7bae15ac4b7a4137bdc6d58226e53372cf46c329a19bf4b2595ff074a35e"
+    },
+    {
+      "path": "docs/final-retest-evidence/sql-admin_calendar.txt",
+      "sha256": "d782b3aae63607bf9fbb0a204ca7cd59476306fc8a3744a075c1b397dc43ff4b"
+    },
+    {
+      "path": "docs/final-retest-evidence/sql-analytics.txt",
+      "sha256": "c8d93d75a49fe60df54a0a3732ce915263f772a2f4a819775b1225b51ab753ce"
+    },
+    {
+      "path": "docs/final-retest-evidence/sql-device_sessions.txt",
+      "sha256": "7b5ff969c04d0fa7abb2a23156d66fc18bbfc74ab0efb93b19dbeb03f812a761"
+    },
+    {
+      "path": "docs/final-retest-evidence/sql-notifications.txt",
+      "sha256": "2cc32810b6593c05ab1039cde5568b695f70654931030b209b5db85677ae30ba"
+    },
+    {
+      "path": "docs/final-retest-evidence/sql-pairing.txt",
+      "sha256": "d782b3aae63607bf9fbb0a204ca7cd59476306fc8a3744a075c1b397dc43ff4b"
+    },
+    {
+      "path": "docs/final-retest-evidence/sql-schema.txt",
+      "sha256": "3fb1a5267d05d313acc30000abb48dadae3d61baf8bebe762c1fbe736427d7e0"
+    },
+    {
+      "path": "docs/final-retest-evidence/sql-weekly.txt",
+      "sha256": "d78eb8488ca242d332a319d1c1e8a7a22748556398b14f72239ca88e3601b1ba"
+    },
+    {
+      "path": "docs/final-retest-evidence/typecheck.txt",
+      "sha256": "41ff2ba9cc0c1930500956157619676364056f28f70bfa9ba3c368e93313ffdb"
+    }
+  ],
+  "packet_hash": "sha256:ca62e3d043da059a17b30cd2ecf6fb7281b2e26109db51771310c4ba510453f2"
+}

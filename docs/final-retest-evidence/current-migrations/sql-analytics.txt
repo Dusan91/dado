@@ -1,0 +1,21 @@
+BEGIN
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+WARNING:  there is already a transaction in progress
+BEGIN
+SET
+CREATE TABLE
+CREATE FUNCTION
+DO
+ requirement | passed | known_defect 
+-------------+--------+--------------
+(0 rows)
+
+ assertions | passed | unexpected_failures | known_defects 
+------------+--------+---------------------+---------------
+        110 |    110 |                   0 |             0
+(1 row)
+
+ROLLBACK
+Analytics/rewards acceptance passed

@@ -1,0 +1,9 @@
+BEGIN
+CREATE FUNCTION
+REVOKE
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+SET
+ERROR:  Server household today
+CONTEXT:  PL/pgSQL function inline_code_block line 24 at ASSERT

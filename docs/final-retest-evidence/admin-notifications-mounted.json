@@ -1,0 +1,287 @@
+{
+  "scope": "Mounted current-source components with controlled adapters; no real Auth, receipts or waiting worker",
+  "target": "http://127.0.0.1:5199",
+  "results": [
+    {
+      "scenario": "V01 same-date submit retains new-task draft",
+      "passed": true
+    },
+    {
+      "scenario": "V01 unmounted private task content concealed",
+      "passed": true
+    },
+    {
+      "scenario": "V01 same-scope remount restores new-task draft",
+      "passed": true
+    },
+    {
+      "scenario": "V01 edit toggle retains stored edit draft",
+      "passed": true
+    },
+    {
+      "scenario": "V01 reopening edit restores draft",
+      "passed": true
+    },
+    {
+      "scenario": "V01 explicit edit discard clears only edit draft",
+      "passed": true
+    },
+    {
+      "scenario": "V01 explicit create discard clears new draft",
+      "passed": true
+    },
+    {
+      "scenario": "V01 household midnight leaves draft attached to its now-read-only date",
+      "passed": true
+    },
+    {
+      "scenario": "V01 refreshed editor retains original draft and precondition",
+      "passed": true
+    },
+    {
+      "scenario": "V01 stale edit sends the original revision and enters conflict review",
+      "passed": true
+    },
+    {
+      "scenario": "V01 replacement scope clears private drafts",
+      "passed": true
+    },
+    {
+      "scenario": "V01 conflict replaces exact retry with review hold",
+      "passed": true
+    },
+    {
+      "scenario": "V01 review survives same-scope unmount/resume",
+      "passed": true
+    },
+    {
+      "scenario": "V01 review blocks another write before acknowledgment",
+      "passed": true
+    },
+    {
+      "scenario": "V01 acknowledgment releases review hold",
+      "passed": true
+    },
+    {
+      "scenario": "V01 uncertain response retains original closure",
+      "passed": true
+    },
+    {
+      "scenario": "V01 uncertain request survives same-scope remount",
+      "passed": true
+    },
+    {
+      "scenario": "V01 exact closure retry settles once",
+      "passed": true
+    },
+    {
+      "scenario": "V01 configuration rejection releases retry and review",
+      "passed": true
+    },
+    {
+      "scenario": "V01 configuration rejection is explained",
+      "passed": true
+    },
+    {
+      "scenario": "V03 history default follows server Monday/today under -3-day skew",
+      "passed": true,
+      "actual": [
+        "2026-12-07",
+        "2026-12-11"
+      ]
+    },
+    {
+      "scenario": "V03 history preserves deliberate range under -3-day skew",
+      "passed": true
+    },
+    {
+      "scenario": "V03 history default follows server Monday/today under 3-day skew",
+      "passed": true,
+      "actual": [
+        "2026-12-07",
+        "2026-12-11"
+      ]
+    },
+    {
+      "scenario": "V03 history preserves deliberate range under 3-day skew",
+      "passed": true
+    },
+    {
+      "scenario": "V04 legacy out-of-range rule remains editable and explains its unsupported date",
+      "passed": true
+    },
+    {
+      "scenario": "V04 declining a rule switch keeps the dirty rule open",
+      "passed": true
+    },
+    {
+      "scenario": "V04 explicit date removal yields a valid repair command",
+      "passed": true
+    },
+    {
+      "scenario": "V04 confirming rule discard opens the requested editor",
+      "passed": true
+    },
+    {
+      "scenario": "V04 declining template close retains the draft",
+      "passed": true
+    },
+    {
+      "scenario": "V04 confirming template discard opens the new editor",
+      "passed": true
+    },
+    {
+      "scenario": "V04 target rejection releases the notification retry hold and is explained",
+      "passed": true
+    },
+    {
+      "scenario": "V04 a valid alternative remains writable after target rejection",
+      "passed": true
+    }
+  ],
+  "calls": [
+    {
+      "operation": "read_tasks",
+      "args": {
+        "p_household_id": "integrated-qa",
+        "p_effective_date": "2026-12-11"
+      }
+    },
+    {
+      "operation": "read_tasks",
+      "args": {
+        "p_household_id": "integrated-qa",
+        "p_effective_date": "2026-12-11"
+      }
+    },
+    {
+      "operation": "read_tasks",
+      "args": {
+        "p_household_id": "integrated-qa",
+        "p_effective_date": "2026-12-11"
+      }
+    },
+    {
+      "operation": "read_tasks",
+      "args": {
+        "p_household_id": "integrated-qa",
+        "p_effective_date": "2026-12-11"
+      }
+    },
+    {
+      "operation": "read_tasks",
+      "args": {
+        "p_household_id": "integrated-qa",
+        "p_effective_date": "2026-12-11"
+      }
+    },
+    {
+      "operation": "read_tasks",
+      "args": {
+        "p_household_id": "integrated-qa",
+        "p_effective_date": "2026-12-11"
+      }
+    },
+    {
+      "operation": "mutate_calendar",
+      "args": {
+        "p_household_id": "integrated-qa",
+        "p_expected_revision": 1,
+        "p_operation_id": "a11f37ce-ee07-4c38-aa85-422ec685324a",
+        "p_kind": "edit",
+        "p_payload": {
+          "label": "Edit from revision 1",
+          "taskId": "qa-task",
+          "effectiveDate": "2026-12-11"
+        }
+      }
+    },
+    {
+      "operation": "read_tasks",
+      "args": {
+        "p_household_id": "integrated-qa",
+        "p_effective_date": "2026-12-11"
+      }
+    },
+    {
+      "operation": "read_admin_calendar_range",
+      "args": {
+        "p_household_id": "integrated-qa",
+        "p_first_date": "2026-12-08",
+        "p_last_date": "2026-12-08",
+        "p_task_id": "qa-task"
+      }
+    },
+    {
+      "operation": "read_admin_calendar_range",
+      "args": {
+        "p_household_id": "integrated-qa",
+        "p_first_date": "2026-12-07",
+        "p_last_date": "2026-12-11",
+        "p_task_id": "qa-task"
+      }
+    },
+    {
+      "operation": "read_admin_calendar_range",
+      "args": {
+        "p_household_id": "integrated-qa",
+        "p_first_date": "2026-12-01",
+        "p_last_date": "2026-12-03",
+        "p_task_id": "qa-task"
+      }
+    },
+    {
+      "operation": "read_admin_calendar_range",
+      "args": {
+        "p_household_id": "integrated-qa",
+        "p_first_date": "2026-12-14",
+        "p_last_date": "2026-12-14",
+        "p_task_id": "qa-task"
+      }
+    },
+    {
+      "operation": "read_admin_calendar_range",
+      "args": {
+        "p_household_id": "integrated-qa",
+        "p_first_date": "2026-12-07",
+        "p_last_date": "2026-12-11",
+        "p_task_id": "qa-task"
+      }
+    },
+    {
+      "operation": "read_admin_calendar_range",
+      "args": {
+        "p_household_id": "integrated-qa",
+        "p_first_date": "2026-12-01",
+        "p_last_date": "2026-12-03",
+        "p_task_id": "qa-task"
+      }
+    },
+    {
+      "operation": "mutate_notification_config",
+      "args": {
+        "p_operation_id": "80d631fb-2d01-4083-8c20-8c2e8454604b",
+        "p_expected_revision": 2,
+        "p_kind": "disableDevicePush",
+        "p_payload": {
+          "id": "inactive"
+        },
+        "p_household_id": "integrated-qa"
+      }
+    },
+    {
+      "operation": "mutate_notification_config",
+      "args": {
+        "p_operation_id": "bb98c4b9-27c1-4a06-bbf1-8aa8f62065da",
+        "p_expected_revision": 2,
+        "p_kind": "disableDevicePush",
+        "p_payload": {
+          "id": "alternate"
+        },
+        "p_household_id": "integrated-qa"
+      }
+    }
+  ],
+  "completedAt": "2026-12-11T11:09:09.647Z",
+  "harness_sha256": "a264d16bc1b211ecd669933d9aa496a2c8b9377813a391d58463982169661f17"
+}

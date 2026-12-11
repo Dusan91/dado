@@ -1,0 +1,40 @@
+{
+  "testedAt": "2026-12-11T11:10:39.619Z",
+  "target": "supabase_db_dado-accept-current",
+  "api": "http://127.0.0.1:58321",
+  "origin": "http://127.0.0.1:5199",
+  "fingerprints": {
+    "src/auth/auth.ts": "2b96d17d1b2b77671c6c0724da0784652d2d0229705ce2870077a28020ccfb3e",
+    "src/auth/AdminAuth.tsx": "bbd36ec27657faaac9d14c335bd06d4993ba0f2af005f5ef0146cff0d2c05527",
+    "src/auth/DeviceSession.tsx": "5336eaa7d2c51fa001acdf9402242df6b76800b9f77ded7b90e937e2dfd6bd77",
+    "src/weekly/liveData.ts": "3ad6735bc14a4fb009504c506ece2385098deaa9d9a5ea09c91da0a946be3329",
+    "src/weekly/privateStorage.ts": "6c844df6569157b5ac1d31d07d798eef41ff5c9dff92f4e6ba9c37da33645e69"
+  },
+  "scope": "Mounted current-source app; live signed device sessions; controlled admin enrollment responses",
+  "passes": [
+    "target identity and migrations 00-23 verified",
+    "mounted source configured for verified disposable API",
+    "controlled enrollment secret rendered in mounted AdminAuth",
+    "enrollment secret concealed immediately on hidden visibility",
+    "enrollment secret concealed during delayed resume validation",
+    "enrollment secret restored after matching factor and session validation",
+    "persisted pagehide conceals enrollment secret",
+    "persisted pageshow validates before showing enrollment",
+    "temporary validation failure keeps secret concealed",
+    "offline keeps enrollment secret concealed",
+    "reconnect keeps secret concealed during validation",
+    "denied resume keeps enrollment secret concealed",
+    "replacement session cannot render old enrollment",
+    "same session with a replaced factor cannot render the stale key",
+    "exact mounted fixture cleanup"
+  ],
+  "failures": [
+    "Live private fixture did not render; get_access HTTP 500, status unavailable"
+  ],
+  "limitations": [
+    "Synthetic persisted-page and visibility events, not physical sleep/BFCache.",
+    "Database-session deadline, not natural JWT expiry.",
+    "Admin enrollment responses controlled; no enrolled-admin recovery/TOTP acceptance.",
+    "No real in-flight HTTP crash or server wall-clock rollover."
+  ]
+}

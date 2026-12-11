@@ -1,0 +1,7 @@
+migration_versions|25
+users|6
+tasks|3
+bootstrap_rows|0
+pending_outbox|0
+20000000-0000-4000-8000-000000000001|3
+20000000-0000-4000-8000-000000000002|1

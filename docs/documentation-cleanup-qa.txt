@@ -1,0 +1,93 @@
+DADO documentation cleanup QA — task-verify-cleanup
+Verified: 2026-12-11T11:23:42.974Z
+Repository: /Users/dusanmilenkovic/Desktop/private-projects/dado
+Disposition: CORRECTIONS REQUIRED; documentation closeout withheld.
+This is a QA observation record, not a READY handoff or release approval.
+
+Scope and executed checks
+- Inventoried project Markdown recursively, excluding dependencies, dist and Git.
+  Found 30 files: README.md, todo.md and 28 files under docs/.
+- Parsed all 31 original-file decisions in documentation-retention.md.
+  All 29 Keep/Update paths exist; both Remove/Merge paths are absent.
+  The retention decision itself is the sole additional Markdown file.
+  No original retained path is missing and no existing Markdown is unaccounted.
+- Checked 317 local Markdown/HTML link occurrences, including Markdown heading
+  fragments with duplicate-heading suffixes. Found 41 missing-target occurrences;
+  no missing Markdown heading fragment on an existing target.
+  External URLs and non-Markdown source line fragments were not validated.
+- Searched retired basenames in project text outside dependencies/build output.
+  Remaining references are retirement decisions and explicit historical inventory;
+  no active link to either retired file was found.
+- Traversed Markdown navigation from README.md and todo.md: every retained
+  original document is reachable. documentation-retention.md is not reachable.
+- Inspected known caller locations in src/, pwa/, supabase/ and root configuration;
+  no additional Markdown callers were found by the text scan.
+- Recomputed SHA-256 for all 72 evidence files in the final-retest final index:
+  all exist and match. All 94 application files in current-migrations/manifest.json
+  also match. This checks referenced bytes, not the index's JCS packet hash.
+  No prior evidence timestamp was renewed and no runtime suite was rerun.
+
+Original-file accounting (paths relative to docs/ unless prefixed ../)
+Keep: ../README.md, implementation.md, redesign.md, acceptance-report.md,
+  phase-audit.md, sections-07-16-audit.md, current-disposable-acceptance.md,
+  infrastructure-validation.md, local-validation-target.md, security-review.md,
+  admin-lifecycle-qa.md, frontend-dependency-alignment.md, presentation-qa.md,
+  notification-acceptance.md, notification-management-qa.md,
+  integrated-local-acceptance.md, local-followup.md, final-retest.md,
+  cached-shell-upgrade-qa.md, physical-pwa-push-acceptance.md,
+  hosted-release-behavior-qa.md.
+Update: ../todo.md, behavior-contract.md, local-integration.md,
+  continuation-contract.md, execution-matrix.md, blokers.md,
+  release-operations.md, auth-offline-qa.md.
+Remove: questions.md.
+Merge: auth-offline-v02-fix-handoff.md.
+Total: 21 Keep + 8 Update + 1 Remove + 1 Merge = 31 originals.
+
+Required corrections before documentation closeout
+1. Broken relative navigation: local-integration.md:28 (1 occurrence),
+   phase-audit.md:24–28,34–37,43–47 (36 occurrences), and blokers.md:8–10
+   (4 occurrences). These links incorrectly resolve repository-root paths from
+   docs/. Prefix existing root destinations with ../. All but package-lock.json
+   exist at the root-relative destination. The retired package-lock.json citation
+   at phase-audit.md:24 must be labeled historical plain text or linked to a
+   verifiable historical artifact; do not claim pnpm-lock.yaml is that old file.
+   Preserve historical observations and dated source-line limitations.
+2. Wrong-but-existing destination: phase-audit.md:24 links tsconfig.json to
+   docs/tsconfig.json rather than the root configuration described by the row.
+   Retarget to ../tsconfig.json. An existence-only checker cannot detect this.
+3. Add an inbound navigation link to documentation-retention.md from the backlog
+   or another reachable documentation entry point. Link this QA evidence there
+   when routing the corrections.
+4. local-integration.md:30 still presents scheduled-unmasked counting as a shared
+   contract, contrary to the approved option-B behavior. Mark that counting rule
+   historical/superseded and link redesign.md's approved behavior and the current
+   behavior-contract.md, without rewriting the original historical result.
+5. Original-content comparison is not independently reproducible: the retention
+   record says both removed files were copied outside the checkout and compared,
+   but supplies no backup location or original content digest. Neither original
+   was found in the approved temporary directory at search depth four. Supply
+   accessible source copies/fingerprints and compare them against the retained
+   destinations before claiming the full removal/merge transfer independently
+   verified. No missing transferred fact was demonstrated from available evidence.
+
+Content and status findings
+- The historical V02 subsection retains the failing AdminAuth fingerprint,
+  reproduction, both raw evidence links, harness caveats and retest criteria,
+  separately linked to later fix/retest results. The fingerprint agrees with
+  auth-offline-mounted-evidence.json.
+- Pairing lifetime, fixture ownership and physical prerequisites have retained
+  destinations. The primary contracts and release/recovery runbooks are reachable.
+- Current acceptance ledger, execution matrix and backlog consistently keep
+  B08/B09/B12/B13 and V01–V04 open, V05/V06 blocked and hosted V07 owner-deferred;
+  cached pre-22 compatibility is still open. B02's specifically bounded
+  README/runbook links resolve despite the separate historical links found above.
+- Local passes remain scoped: rollback-only SQL is not clean/populated rollout;
+  controlled mounted checks are not signed frozen-build/waiting-worker acceptance.
+  Signed Auth HTTP 500/render failure and frozen-demo completion failures remain
+  visible. Operator authorization, devices/HTTPS/independent sender, recovery
+  resources and authentic pre-22 assets remain explicit prerequisites.
+- No unsupported completed product/release status was found in the current ledger.
+  The owner-directed test skip remains workflow-specific, not a product pass.
+
+Only this QA evidence file was added. No source, contracts, status ledgers,
+migrations, grants, credentials, running services or original documents changed.

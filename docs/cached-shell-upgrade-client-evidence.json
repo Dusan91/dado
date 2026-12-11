@@ -1,0 +1,26 @@
+{
+  "task": "verify-cached-shell-upgrade",
+  "recorded_at": "2026-12-11T09:31:51.143Z",
+  "result": "INCOMPLETE",
+  "browser_context": "verify-cached-shell-upgrade (isolated, unpaired)",
+  "origin": "http://localhost:5173",
+  "script": "/assets/index-BJwoNts1.js",
+  "controller": "http://localhost:5173/service-worker.js",
+  "cache": "dado-public-shell-c9aad3b6bd7e704dbb1889c50c43da003aab5aa6791608ff1af1f115be7bf5fb",
+  "observed": [
+    "Current shell installed an active service worker and public-shell cache.",
+    "Clicking Osveži aplikaciju navigated/reloaded the page successfully.",
+    "After reload the same script and cache generation were active.",
+    "Fetched current script contained set_push_preference and report_push_permission, but not set_push_enabled."
+  ],
+  "not_observed": [
+    "A cached authentic pre-migration-22 shell calling the retired operation against the upgraded backend.",
+    "The historical shell's user-visible preference failure.",
+    "An old-to-new cache/controller transition.",
+    "Successful notification preference interaction through the refreshed paired-device UI.",
+    "Paired identity preservation across that transition."
+  ],
+  "blocker": "No retained pre-22 shell/build artifact with verifiable provenance was found in the checkout dist or available temporary JavaScript builds. No historical Git revision is available in this checkout.",
+  "data_evidence": "cached-shell-upgrade-data-evidence.json",
+  "boundary": "A current-to-current unpaired refresh is not cached-shell upgrade acceptance. SQL RPC success is not browser preference recovery."
+}

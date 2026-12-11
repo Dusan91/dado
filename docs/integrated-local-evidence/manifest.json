@@ -1,0 +1,70 @@
+{
+  "task": "task-verify-local",
+  "started_at": "2026-12-11T10:46:20.983551+00:00",
+  "repository": "/Users/dusanmilenkovic/Desktop/private-projects/dado",
+  "source_fingerprint": "sha256:4905cce45105244cca64849c984d1c65dd216043a66b18ae0dbd166513de9b51",
+  "migration_fingerprint": "sha256:051c52c37fa7df4a927039a2921b4b42719bcac763d730a64f8bf0f193695471",
+  "built_assets_fingerprint": "sha256:99c677198a1c087dac8c9dc49eea55e39e5a761fac70cdd4a979bbbc42418340",
+  "target": "supabase_db_dado-qa-25",
+  "scope": "Local SQL and synthetic PWA only; no reset, hosted deployment or push delivery.",
+  "results": [
+    {
+      "scenario": "migration-history",
+      "exit_code": 0,
+      "evidence": "migration-history.txt"
+    },
+    {
+      "scenario": "build",
+      "exit_code": 0,
+      "evidence": "build.txt"
+    },
+    {
+      "scenario": "lint",
+      "exit_code": 0,
+      "evidence": "lint.txt"
+    },
+    {
+      "scenario": "pwa-synthetic",
+      "exit_code": 0,
+      "evidence": "pwa-synthetic.txt"
+    },
+    {
+      "scenario": "sql-schema",
+      "exit_code": 0,
+      "evidence": "sql-schema.txt"
+    },
+    {
+      "scenario": "sql-pairing",
+      "exit_code": 0,
+      "evidence": "sql-pairing.txt"
+    },
+    {
+      "scenario": "sql-weekly",
+      "exit_code": 0,
+      "evidence": "sql-weekly.txt"
+    },
+    {
+      "scenario": "sql-admin_calendar",
+      "exit_code": 0,
+      "evidence": "sql-admin_calendar.txt"
+    },
+    {
+      "scenario": "sql-analytics",
+      "exit_code": 0,
+      "evidence": "sql-analytics.txt"
+    },
+    {
+      "scenario": "sql-device_sessions",
+      "exit_code": 0,
+      "evidence": "sql-device_sessions.txt"
+    },
+    {
+      "scenario": "sql-notifications",
+      "exit_code": 0,
+      "evidence": "sql-notifications.txt"
+    }
+  ],
+  "finished_at": "2026-12-11T10:47:46.511051+00:00",
+  "source_fingerprint_after": "sha256:4905cce45105244cca64849c984d1c65dd216043a66b18ae0dbd166513de9b51",
+  "built_assets_fingerprint_after": "sha256:99c677198a1c087dac8c9dc49eea55e39e5a761fac70cdd4a979bbbc42418340"
+}

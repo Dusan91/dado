@@ -1,0 +1,45 @@
+         validated_at          
+-------------------------------
+ 2026-12-11 09:28:00.516643+00
+(1 row)
+
+             operation_id             |       action       | effects 
+--------------------------------------+--------------------+---------
+ f2672f44-1090-4443-820a-4e72ea2642a0 | completion.correct |       1
+ 256bb626-2f21-4311-b87c-403acc016523 | device.rename      |       1
+ f40b5514-df97-493a-8587-901834795c2f | device.revoke      |       1
+ 09877d22-f361-4119-af6e-9bd686770154 | task.create        |       1
+ 704b8ce4-40c6-455d-9a2b-d44ec00bf217 | task.create        |       1
+ e45f7972-1b75-4f29-a042-880a12c340d8 | task.create        |       1
+(6 rows)
+
+ revision 
+----------
+       11
+(1 row)
+
+            name             | revoked 
+-----------------------------+---------
+ QA lifecycle renamed tablet | t
+(1 row)
+
+ local_date | completed | rows 
+------------+-----------+------
+ 2026-12-07 | t         |    1
+(1 row)
+
+           label            | count 
+----------------------------+-------
+ QA concurrent winner 2     |     1
+ QA concurrent winning task |     1
+ QA lifecycle calendar      |     1
+ QA waiting uncertain task  |     1
+ QA worker saved task       |     1
+(5 rows)
+
+             household_id             |  display_name   |          created_at           
+--------------------------------------+-----------------+-------------------------------
+ 20000000-0000-4000-8000-000000000002 | Fixture child B | 2026-12-11 08:34:28.918175+00
+ 20000000-0000-4000-8000-000000000001 | Fixture child A | 2026-12-11 08:34:28.918175+00
+(2 rows)
+

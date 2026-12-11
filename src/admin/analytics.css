@@ -1,0 +1,212 @@
+.admin-analytics {
+  min-width: 0;
+}
+
+.admin-analytics form small {
+  flex-basis: 100%;
+  color: var(--muted);
+}
+
+.analytics-card,
+.analytics-month,
+.analytics-history {
+  display: grid;
+  gap: 0.75rem;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.analytics-card {
+  container-type: inline-size;
+  padding: clamp(0.75rem, 3vw, 1.25rem);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-control);
+  background: var(--surface);
+}
+
+.analytics-card h4 {
+  font-weight: 700;
+}
+
+.analytics-metrics,
+.analytics-grid {
+  display: grid;
+  gap: 0.75rem;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+}
+
+.analytics-metrics {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 8rem), 1fr));
+}
+
+.analytics-metrics > div {
+  padding: 0.75rem;
+  border-radius: var(--radius-control);
+  background: var(--primary-soft);
+}
+
+.analytics-metrics dd {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 750;
+  font-variant-numeric: tabular-nums;
+}
+
+.analytics-badge {
+  display: inline-block;
+  margin-inline-start: 0.5rem;
+  padding-inline: 0.4rem;
+  border-radius: 0.35rem;
+  background: var(--achievement-surface);
+  color: var(--achievement);
+  font-size: var(--text-secondary);
+}
+
+.analytics-trend,
+.analytics-results {
+  display: grid;
+  gap: 0.65rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.analytics-trend-label {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.25rem 1rem;
+}
+
+.analytics-chart {
+  min-width: 0;
+  margin-block: 0.75rem;
+  color: var(--muted);
+  font-size: var(--text-annotation);
+}
+
+@container (max-width: 10rem) {
+  .analytics-chart {
+    display: none;
+  }
+}
+
+.analytics-results > li {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 1rem;
+  padding-block: 0.5rem;
+  border-block-end: 1px solid var(--border);
+}
+
+.analytics-history {
+  flex: 1 0 100%;
+  padding: 0.75rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-control);
+}
+
+.analytics-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 0.85rem;
+  padding: 0;
+  list-style: none;
+}
+
+.analytics-legend li {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.analytics-legend [data-state] {
+  width: 1rem;
+  height: 1rem;
+  flex-shrink: 0;
+  border: 1px solid var(--control-border);
+  border-radius: 0.25rem;
+  background: var(--day-background, var(--surface));
+}
+
+.analytics-activity-grid {
+  /* Seven 3rem day targets and six 0.25rem gaps. */
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 22.5rem), 1fr));
+}
+
+.analytics-month {
+  container-type: inline-size;
+}
+
+.analytics-calendar {
+  display: none;
+}
+
+@container (min-width: 22.5rem) {
+  .analytics-calendar {
+    display: grid;
+    grid-template-columns: repeat(7, minmax(var(--touch-target), 1fr));
+    align-content: start;
+    gap: 0.25rem;
+    text-align: center;
+  }
+
+  .auth-panel .admin-home .analytics-day-picker {
+    display: none;
+  }
+}
+
+.admin-analytics .analytics-calendar button {
+  min-width: var(--touch-target);
+  min-height: var(--touch-target);
+  padding: 0;
+  border: 1px solid var(--control-border);
+  border-radius: 0.35rem;
+  color: var(--day-text, var(--text));
+  background: var(--day-background, var(--surface));
+  text-align: center;
+  text-decoration: none;
+  font-variant-numeric: tabular-nums;
+}
+
+.admin-analytics .analytics-calendar button:hover,
+.admin-analytics .analytics-calendar button[aria-pressed="true"] {
+  outline: 2px solid var(--focus);
+  outline-offset: -2px;
+  text-decoration: underline;
+}
+
+.admin-analytics [data-state="future"] {
+  border-style: dashed;
+}
+
+.admin-analytics [data-state="masked"] {
+  --day-background: var(--masked-surface);
+  --day-text: var(--masked);
+}
+
+.admin-analytics [data-state="zero_due"] {
+  --day-background: var(--canvas);
+  --day-text: var(--muted);
+  border-style: dotted;
+}
+
+.admin-analytics [data-state="zero"] {
+  --day-background: var(--achievement-surface);
+  --day-text: var(--achievement);
+}
+
+.admin-analytics [data-state="progress"] {
+  --day-background: var(--primary-active);
+  --day-text: var(--primary);
+}
+
+.admin-analytics [data-state="success"] {
+  --day-background: var(--complete-surface);
+  --day-text: var(--complete);
+}
+
+.analytics-day-detail {
+  min-height: 3em;
+}

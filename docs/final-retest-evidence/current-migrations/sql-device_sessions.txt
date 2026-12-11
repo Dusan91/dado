@@ -1,0 +1,87 @@
+BEGIN
+CREATE FUNCTION
+WARNING:  there is already a transaction in progress
+CREATE FUNCTION
+CREATE FUNCTION
+BEGIN
+SET
+CREATE TABLE
+CREATE FUNCTION
+DO
+                                 requirement                                 | passed |                                                                         observed                                                                         
+-----------------------------------------------------------------------------+--------+----------------------------------------------------------------------------------------------------------------------------------------------------------
+ live device session paired                                                  | t      | positive control
+ live device session reads week                                              | t      | positive control
+ live device session reads rewards                                           | t      | positive control
+ live device session reads household                                         | t      | 1
+ live device session sees revisions                                          | t      | positive control
+ live device remains isolated from other household                           | t      | cross-household requests
+ live device can enroll push                                                 | t      | {"enabled": true, "permission": "granted", "subscribed": true}
+ live device commits completion with reward                                  | t      | {"token": "7d58362b4d8adcf21626a138e7bebe33122abeaba6c7986838a9cb6c8bbb9cb0", "value": true, "status": "committed", "revision": 1, "completedDay": true}
+ ended session discovery denied                                              | t      | {"error": "forbidden"}
+ ended session week denied                                                   | t      | forbidden
+ ended session rewards denied                                                | t      | forbidden
+ ended session direct RLS household denied                                   | t      | 0
+ ended session direct revision, device and profile RLS denied                | t      | RLS reads
+ ended session reward wrapper denied                                         | t      | {"error": "forbidden"}
+ ended session legacy completion denied                                      | t      | {"error": "forbidden"}
+ ended session legacy receipt lookup denied                                  | t      | {"error": "forbidden"}
+ ended session reward receipt lookup denied                                  | t      | {"error": "forbidden"}
+ ended session self-service push denied                                      | t      | state, registration, permission and preference
+ expired session discovery denied                                            | t      | {"error": "forbidden"}
+ expired session week denied                                                 | t      | forbidden
+ expired session rewards denied                                              | t      | forbidden
+ expired session direct RLS household denied                                 | t      | 0
+ expired session direct revision, device and profile RLS denied              | t      | RLS reads
+ expired session reward wrapper denied                                       | t      | {"error": "forbidden"}
+ expired session legacy completion denied                                    | t      | {"error": "forbidden"}
+ expired session legacy receipt lookup denied                                | t      | {"error": "forbidden"}
+ expired session reward receipt lookup denied                                | t      | {"error": "forbidden"}
+ expired session self-service push denied                                    | t      | state, registration, permission and preference
+ missing claim session discovery denied                                      | t      | {"error": "forbidden"}
+ missing claim session week denied                                           | t      | forbidden
+ missing claim session rewards denied                                        | t      | forbidden
+ missing claim session direct RLS household denied                           | t      | 0
+ missing claim session direct revision, device and profile RLS denied        | t      | RLS reads
+ missing claim session reward wrapper denied                                 | t      | {"error": "forbidden"}
+ missing claim session legacy completion denied                              | t      | {"error": "forbidden"}
+ missing claim session legacy receipt lookup denied                          | t      | {"error": "forbidden"}
+ missing claim session reward receipt lookup denied                          | t      | {"error": "forbidden"}
+ missing claim session self-service push denied                              | t      | state, registration, permission and preference
+ malformed claim session discovery denied                                    | t      | {"error": "forbidden"}
+ malformed claim session week denied                                         | t      | forbidden
+ malformed claim session rewards denied                                      | t      | forbidden
+ malformed claim session direct RLS household denied                         | t      | 0
+ malformed claim session direct revision, device and profile RLS denied      | t      | RLS reads
+ malformed claim session reward wrapper denied                               | t      | {"error": "forbidden"}
+ malformed claim session legacy completion denied                            | t      | {"error": "forbidden"}
+ malformed claim session legacy receipt lookup denied                        | t      | {"error": "forbidden"}
+ malformed claim session reward receipt lookup denied                        | t      | {"error": "forbidden"}
+ malformed claim session self-service push denied                            | t      | state, registration, permission and preference
+ another user session discovery denied                                       | t      | {"error": "forbidden"}
+ another user session week denied                                            | t      | forbidden
+ another user session rewards denied                                         | t      | forbidden
+ another user session direct RLS household denied                            | t      | 0
+ another user session direct revision, device and profile RLS denied         | t      | RLS reads
+ another user session reward wrapper denied                                  | t      | {"error": "forbidden"}
+ another user session legacy completion denied                               | t      | {"error": "forbidden"}
+ another user session legacy receipt lookup denied                           | t      | {"error": "forbidden"}
+ another user session reward receipt lookup denied                           | t      | {"error": "forbidden"}
+ another user session self-service push denied                               | t      | state, registration, permission and preference
+ independent live session retains reads and revisions                        | t      | same authorized binding
+ independent live session can deliberately disable push                      | t      | {"enabled": false, "permission": "granted", "subscribed": true}
+ self-only subscription renewal preserves an explicit opt-out                | t      | {"enabled": false, "permission": "granted", "subscribed": true}
+ independent live session can deliberately enable push                       | t      | {"enabled": true, "permission": "granted", "subscribed": true}
+ independent live session can write via legacy RPC                           | t      | {"token": "44e810680d164e1489d8eec0c1a9f40c9c9715f21285d128ad1ea4c01be8f69e", "value": false, "status": "committed", "revision": 2}
+ independent live session can retrieve exact receipt after correction        | t      | both RPCs
+ eligible background push binding survives termination of all login sessions | t      | worker recipient selection
+ revocation deletes the device subscription                                  | t      | no subscription remains
+ revoked device cannot re-register or report permission                      | t      | live session, revoked binding
+(67 rows)
+
+ assertions | passed | failed 
+------------+--------+--------
+         67 |     67 |      0
+(1 row)
+
+ROLLBACK

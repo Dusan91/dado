@@ -1,0 +1,58 @@
+PASS daily parser (legacy)
+PASS daily parser ?date=2026-12-07
+PASS daily parser ?date=2024-02-29
+PASS daily parser ?date=2026-02-29
+PASS daily parser ?date=2026-02-30
+PASS daily parser ?date=0000-01-01
+PASS daily parser ?date=2026-1-01
+PASS daily parser ?date=2026-12-07&date=2026-12-08
+PASS Monday week for 2026-01-01
+PASS Monday week for 2026-01-04
+PASS Monday week for 2026-03-29
+PASS Monday week for 2026-10-25
+PASS spring DST civil next day
+PASS fall DST civil next day
+PASS controlled Belgrade date 2025-12-31T22:59:59Z
+PASS controlled Belgrade date 2025-12-31T23:00:00Z
+PASS controlled Belgrade date 2026-03-28T22:59:59Z
+PASS controlled Belgrade date 2026-03-28T23:00:00Z
+PASS controlled Belgrade date 2026-03-29T21:59:59Z
+PASS controlled Belgrade date 2026-03-29T22:00:00Z
+PASS controlled Belgrade date 2026-10-24T21:59:59Z
+PASS controlled Belgrade date 2026-10-24T22:00:00Z
+PASS controlled Belgrade date 2026-10-25T22:59:59Z
+PASS controlled Belgrade date 2026-10-25T23:00:00Z
+PASS clean form permits update
+PASS pending operation blocks update
+PASS outbox marker blocks update
+PASS dirty text blocks update
+PASS dirty checkbox blocks update
+PASS reverted checkbox permits update
+PASS dirty icon select blocks update
+PASS non-first default icon permits update
+PASS implicit first option permits update
+PASS changed multi-select blocks update
+PASS dirty textarea blocks update
+PASS controlled field uses its owner’s dirty marker
+PASS controlled dirty form blocks update
+PASS all standalone assets are precached
+PASS shell cache requests are public and match the built files
+PASS worker leaves POST /rest/v1/rpc/read_tasks on the network
+PASS worker leaves GET /index.html on the network
+PASS worker leaves GET /manifest.webmanifest on the network
+PASS worker push destination /daily?date=2026-12-07
+PASS worker push destination /daily?date=2024-02-29
+PASS worker push destination /daily?date=2026-02-30
+PASS worker push destination /daily?date=0000-01-01
+PASS worker push destination /daily?date=2026-12-07&date=2026-12-08
+PASS worker push destination https://malicious.invalid/daily
+PASS worker push destination /admin
+PASS worker push destination /daily
+PASS unreadable push has generic visible notification
+PASS push uses the precached DADO icon
+PASS exact daily window focused
+PASS overview navigated and focused
+PASS admin recovery pairing left alone
+PASS click cannot leave origin
+PASS closed focus target opens replacement
+{"passed":57,"unexpectedFailures":0}

@@ -1,0 +1,44 @@
+{
+  "testedAt": "2026-12-11T10:38:18.978Z",
+  "target": "supabase_db_dado-accept-current",
+  "api": "http://127.0.0.1:58321",
+  "origin": "http://localhost:5881",
+  "fingerprints": {
+    "src/auth/auth.ts": "f0b885bd4adf2e0eeeccda81de43721f578bf92356e5a1129be45291ee535e79",
+    "src/auth/AdminAuth.tsx": "1a1b7dc14c21942b2a3d387003fd7ba37da5920be7f210c4dcc7484311d12909",
+    "src/auth/DeviceSession.tsx": "7c59c54fbd1f8224692eb5311fe456b87df7afeee59f1e1803866c5c66cad416",
+    "src/weekly/liveData.ts": "3d980ea4c4ed7be9757f430780ce702c6a4fe75fb9d05f58426be5c1d7758ae6",
+    "src/weekly/privateStorage.ts": "76e8e16b738e55f25315bd76ff262ad5f1ef5c7148b5e262249d263e3408cfc7"
+  },
+  "scope": "Mounted current-source app; live signed device sessions; controlled admin enrollment responses",
+  "passes": [
+    "target identity and migrations 00-23 verified",
+    "mounted source configured for verified disposable API",
+    "signed logout mounted positive control",
+    "mounted logout resume refresh rotates token",
+    "mounted logout resume refresh preserves identity",
+    "mounted logout same-session resume restores task",
+    "signed mounted local logout accepted",
+    "mounted signed logout resume conceals private task",
+    "mounted signed logout reload remains concealed",
+    "signed expiry mounted positive control",
+    "mounted expiry resume refresh rotates token",
+    "mounted expiry resume refresh preserves identity",
+    "mounted expiry same-session resume restores task",
+    "mounted database deadline resume conceals private task",
+    "mounted database deadline reload remains concealed",
+    "controlled enrollment secret rendered in mounted AdminAuth",
+    "enrollment secret concealed after denied resume validation",
+    "exact mounted fixture cleanup"
+  ],
+  "failures": [
+    "enrollment secret concealed immediately on hidden visibility",
+    "enrollment secret concealed during delayed resume validation"
+  ],
+  "limitations": [
+    "Synthetic persisted-page and visibility events, not physical sleep/BFCache.",
+    "Database-session deadline, not natural JWT expiry.",
+    "Admin enrollment responses controlled; no enrolled-admin recovery/TOTP acceptance.",
+    "No real in-flight HTTP crash or server wall-clock rollover."
+  ]
+}

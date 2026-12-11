@@ -1,0 +1,38 @@
+{
+  "task": "task-final-retest",
+  "tested_at": "2026-12-11T11:09:52.979931+00:00",
+  "target": "supabase_db_dado-validation-local",
+  "wrapper": [
+    {
+      "requested_exit": 0,
+      "actual_exit": 0,
+      "markers_absent": true,
+      "restricted_logs": true
+    },
+    {
+      "requested_exit": 7,
+      "actual_exit": 7,
+      "markers_absent": true,
+      "restricted_logs": true
+    }
+  ],
+  "grant_query_exit": 0,
+  "grant_evidence_sha256": "c15c7bae15ac4b7a4137bdc6d58226e53372cf46c329a19bf4b2595ff074a35e",
+  "unauthorized_endpoint": [
+    {
+      "case": "missing",
+      "http_status": "503",
+      "exit_code": 0
+    },
+    {
+      "case": "invalid",
+      "http_status": "503",
+      "exit_code": 0
+    }
+  ],
+  "limitations": [
+    "Fresh independent QA defensive smoke, not a separate security-auditor signoff.",
+    "No real startup, historical log inventory, credential rotation, credential provisioning or authorized Cron dispatch.",
+    "B12/B13 remain OPEN; 503 is not expected 401."
+  ]
+}

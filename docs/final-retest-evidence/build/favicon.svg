@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+  <rect width="192" height="192" fill="#5b28b4"/>
+  <!-- The badge fits inside the centered maskable safe zone. -->
+  <rect x="51" y="39" width="90" height="114" rx="18" fill="#fff7ff" stroke="#2d174d" stroke-width="6"/>
+  <path d="M76 41h40v8a8 8 0 0 1-8 8H84a8 8 0 0 1-8-8z" fill="#d0b2ff" stroke="#2d174d" stroke-width="5" stroke-linejoin="round"/>
+  <path d="m72 86 9 9 23-24" fill="none" stroke="#16764f" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="#2d174d">
+    <ellipse cx="82" cy="113" rx="4.5" ry="6"/>
+    <ellipse cx="110" cy="113" rx="4.5" ry="6"/>
+    <path d="M85 124q11 4 22 0c0 17-22 17-22 0Z"/>
+  </g>
+  <path d="M124 68v16m-8-8h16" fill="none" stroke="#805700" stroke-width="3" stroke-linecap="round"/>
+</svg>

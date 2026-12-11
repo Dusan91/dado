@@ -1,0 +1,4 @@
+
+> dado@0.0.0 typecheck /Users/dusanmilenkovic/Desktop/private-projects/dado
+> tsc --noEmit
+

@@ -1,0 +1,21 @@
+{
+  "scope": "Frozen local demo adapter; not protected API completion",
+  "target": "http://127.0.0.1:5201",
+  "completedAt": "2026-12-11T11:11:39.287Z",
+  "beforeRatio": 0,
+  "checkboxCount": 4,
+  "combined": {
+    "happy": true,
+    "confetti": false,
+    "goldStar": true,
+    "percent100": true,
+    "message": false
+  },
+  "results": [
+    {
+      "scenario": "Frozen demo final completion combines all five signals",
+      "passed": false
+    }
+  ],
+  "harness_sha256": "baf355f4a999a36b6c8705f71c622eb04cfe4c90c4095312940149f13358cacc"
+}

@@ -1,0 +1,7 @@
+BEGIN
+CREATE FUNCTION
+WARNING:  there is already a transaction in progress
+BEGIN
+SET
+DO
+ROLLBACK

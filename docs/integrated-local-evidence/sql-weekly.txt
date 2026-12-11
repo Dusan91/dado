@@ -1,0 +1,8 @@
+BEGIN
+WARNING:  there is already a transaction in progress
+CREATE FUNCTION
+BEGIN
+SET
+DO
+ROLLBACK
+Weekly snapshots, writes, receipts, masks, revocation and Belgrade boundaries verified

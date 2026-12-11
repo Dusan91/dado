@@ -1,0 +1,10 @@
+{
+  "testedAt": "2026-12-11T10:32:06.678Z",
+  "target": "supabase_db_dado-accept-current",
+  "passes": [
+    "verified disposable target identity"
+  ],
+  "failures": [
+    "Anonymous fixture signup failed (504)"
+  ]
+}

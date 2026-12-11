@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="640" viewBox="0 0 640 640" role="img" aria-labelledby="title">
+  <title id="title">DADO — Plan it. Do it.</title>
+  <rect width="640" height="640" fill="#5b28b4"/>
+  <circle cx="320" cy="267" r="156" fill="#6b35c3" stroke="#8656dd" stroke-width="2"/>
+  <circle cx="320" cy="267" r="133" fill="#7b4bce"/>
+  <g transform="translate(152 132) scale(1.2)" stroke="#2d174d" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <ellipse cx="139" cy="201" rx="78" ry="10" fill="#24143c" opacity=".3" stroke="none"/>
+    <path d="M89 126c-21 8-32 3-39-15m139 16c20 1 34-12 37-30m-111 73-9 22-12 2m73-24 9 22 12 2" fill="none"/>
+    <circle cx="49" cy="108" r="7" fill="#fff7ff"/>
+    <circle cx="227" cy="95" r="7" fill="#fff7ff"/>
+    <rect x="84" y="39" width="112" height="137" rx="20" fill="#b38af4"/>
+    <rect x="80" y="34" width="111" height="136" rx="19" fill="#fff7ff"/>
+    <path d="M113 35c0-5 4-9 9-9h27c5 0 9 4 9 9v12c0 4-3 7-7 7h-31c-4 0-7-3-7-7z" fill="#d0b2ff"/>
+    <rect x="96" y="66" width="22" height="22" rx="6" fill="#bdf4d2" stroke="#16764f" stroke-width="2.5"/>
+    <path d="m100 76 5 5 9-10m15 6h43" fill="none" stroke="#16764f" stroke-width="3.5"/>
+    <rect x="96" y="97" width="22" height="22" rx="6" fill="#eee3ff" stroke="#8059bb" stroke-width="2.5"/>
+    <path d="M129 108h34" fill="none" stroke="#8059bb" stroke-width="3.5"/>
+    <ellipse cx="117" cy="139" rx="5" ry="7" fill="#2d174d" stroke="none"/>
+    <ellipse cx="155" cy="139" rx="5" ry="7" fill="#2d174d" stroke="none"/>
+    <path d="M126 146q10 4 20 0c0 15-20 15-20 0z" fill="#2d174d" stroke-width="2.5"/>
+    <path d="m221 37 6 12 14 2-10 10 2 14-12-7-12 7 2-14-10-10 14-2z" fill="#ffdb68" stroke-width="3.5"/>
+    <path d="M49 65v22m-11-11h22m180 60v18m-9-9h18" fill="none" stroke="#fff7ff" stroke-width="4"/>
+  </g>
+  <g fill="#fff7ff" font-family="system-ui, sans-serif" text-anchor="middle">
+    <text x="320" y="484" font-size="76" font-weight="900" letter-spacing="8">DADO</text>
+    <text x="320" y="529" font-size="26" font-weight="600">Plan it. Do it.</text>
+  </g>
+</svg>

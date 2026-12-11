@@ -1,0 +1,4 @@
+
+> dado@0.0.0 lint /Users/dusanmilenkovic/Desktop/private-projects/dado
+> oxlint --react-plugin --jsx-a11y-plugin --deny-warnings src vite.config.ts
+

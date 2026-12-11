@@ -1,0 +1,17 @@
+{
+  "task": "verify-cached-shell-upgrade",
+  "recorded_at": "2026-12-11T09:31:44.961Z",
+  "scope": "Database-only transactional reconstruction of the pre-22 endpoint names on a through-23 backend; not an original pre-22 backend or browser.",
+  "container": "/supabase_db_dado-accept-current 4cec3df6c644827bd91026e6e7d6c99d2739fa663079a45e70a130313aa9a334",
+  "migration_inventory": "24|20261210000000|20261210000023",
+  "source_sha256": {
+    "supabase/checks/cached_shell_upgrade.py": "14c10534d5254869579e75195b6a634ac8628eb901384abc313ccc470eec7e57",
+    "supabase/checks/cached_shell_upgrade.sql": "89fa07d129f57d741843ae3327a14da4b80821f9ebf4922006e0d45ea84706ed",
+    "supabase/migrations/20261210000022_separate_push_permission_reporting.sql": "ef83e4f6e717933c3ae584ab8d144a74121ed28d60b8b222c483745cc8d5037c"
+  },
+  "data_preservation": "PASS: exact JSON snapshots of every row of every public table matched before/after migration-22 replay and after the rejected retired call.",
+  "rpc_behavior": "PASS: authenticated retired call raised 42883; current read/enable/disable/permission-only/read passed, including preserving opt-out.",
+  "cleanup": "t|t|t|t",
+  "transcript": "BEGIN\nSET\nSET\nSET\nCREATE TABLE\nDO\nALTER FUNCTION\nDROP FUNCTION\nCREATE FUNCTION\nSELECT 1\nALTER FUNCTION\nCREATE FUNCTION\nREVOKE\nGRANT\nDO\nDATA: exact public-table row snapshots preserved across migration-22 replay\nDO\nRPC: retired operation rejected with SQLSTATE 42883 and no row changes\nRPC: authenticated current read/enable/disable/permission-only/read passed\nROLLBACK\nCLEANUP: fixture writes and endpoint reconstruction rolled back",
+  "browser_acceptance": "NOT VERIFIED by this test"
+}

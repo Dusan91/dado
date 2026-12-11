@@ -1,0 +1,188 @@
+BEGIN
+CREATE FUNCTION
+BEGIN
+SET
+SET
+WARNING:  there is already a transaction in progress
+CREATE TABLE
+CREATE FUNCTION
+CREATE TABLE
+DO
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+DO
+DO
+  n  |                                          name                                          | passed 
+-----+----------------------------------------------------------------------------------------+--------
+   1 | 21:00 evening slot uses Belgrade winter offset                                         | t
+   2 | 21:00 evening slot uses Belgrade summer offset                                         | t
+   3 | DST spring nonexistent slot skipped                                                    | t
+   4 | DST fall repeated slot chooses first instant                                           | t
+   5 | DST post-fold normal slot                                                              | t
+   6 | scheduler skips spring gap                                                             | t
+   7 | scheduler repeated civil slot has one instant                                          | t
+   8 | inclusive range excludes before start                                                  | t
+   9 | inclusive range includes start                                                         | t
+  10 | inclusive range includes end                                                           | t
+  11 | inclusive range excludes after end                                                     | t
+  12 | weekday exclusion                                                                      | t
+  13 | weekday inclusion Monday                                                               | t
+  14 | once runs on startsOn                                                                  | t
+  15 | once does not recur                                                                    | t
+  16 | all active targets reserved                                                            | t
+  17 | repeat tick deduplicates recipients                                                    | t
+  18 | future occurrence not queued                                                           | t
+  19 | occurrence older than five minutes not queued                                          | t
+  20 | selected target reserves one device                                                    | t
+  21 | unselected recipient excluded                                                          | t
+  22 | incomplete due day eligible                                                            | t
+  23 | zero completions condition eligible                                                    | t
+  24 | incomplete day excludes completion-only condition                                      | t
+  25 | Applying Kod Oca queues no push                                                        | t
+  26 | Kod Oca skips reminder evaluation                                                      | t
+  27 | Kod Oca blocks pre-send                                                                | t
+  28 | Kod Oca skip reason                                                                    | t
+  29 | Clearing Kod Oca queues no catch-up push; neither status change consumes a celebration | t
+  30 | After clearing Kod Oca reminders use restored obligations                              | t
+  31 | zero due blocks pre-send                                                               | t
+  32 | zero due skip reason                                                                   | t
+  33 | zero due consumes no celebration                                                       | t
+  34 | opt-out after reservation blocks send                                                  | t
+  35 | opt-out has no attempt                                                                 | t
+  36 | revocation after reservation blocks send                                               | t
+  37 | revocation has no attempt                                                              | t
+  38 | revocation retires subscription                                                        | t
+  39 | changed version blocks old reservation                                                 | t
+  40 | changed version reason                                                                 | t
+  41 | disabled rule rechecked before send                                                    | t
+  42 | disabling cancels even claimed work before dispatch                                    | t
+  43 | permission denied after reservation blocks send                                        | t
+  44 | denied permission causes no transport attempt                                          | t
+  45 | expired subscription after reservation blocks send                                     | t
+  46 | expired subscription has no attempt                                                    | t
+  47 | removed target rechecked before send                                                   | t
+  48 | removed target reason                                                                  | t
+  49 | wrong claim cannot prepare                                                             | t
+  50 | authorized fresh work prepares                                                         | t
+  51 | lock-screen copy omits private template values                                         | t
+  52 | payload binds household civil date                                                     | t
+  53 | prepare records exactly one attempt                                                    | t
+  54 | dispatch barrier forbids second prepare                                                | t
+  55 | wrong claim cannot finish                                                              | t
+  56 | accepted transport finalized sent                                                      | t
+  57 | late duplicate finish cannot overwrite accepted                                        | t
+  58 | retry attempt 1 prepares                                                               | t
+  59 | retry 1 records bounded backoff                                                        | t
+  60 | retry 1 releases claim with delay                                                      | t
+  61 | retry attempt 2 prepares                                                               | t
+  62 | retry 2 records bounded backoff                                                        | t
+  63 | retry 2 releases claim with delay                                                      | t
+  64 | retry attempt 3 prepares                                                               | t
+  65 | third rejection exhausts retries                                                       | t
+  66 | uncertain acceptance is terminal without retry                                         | t
+  67 | uncertain delivery retains dispatch barrier                                            | t
+  68 | invalid old endpoint response preserves replacement subscription                       | t
+  69 | invalid current endpoint is retired                                                    | t
+  70 | expired processing lease cannot prepare                                                | t
+  71 | expired occurrence skips                                                               | t
+  72 | expired occurrence never attempts transport                                            | t
+  73 | prior-day event rejected even with future expiry                                       | t
+  74 | prior-day occurrence never attempts transport                                          | t
+  75 | historical correction creates no event                                                 | t
+  76 | today complete transition consumes one event                                           | t
+  77 | today complete transition reserves both devices                                        | t
+  78 | celebration history matches reservations                                               | t
+  79 | same-value replay and undo redo template edit do not duplicate                         | t
+  80 | completed day skips evening reminder                                                   | t
+  81 | complete-day skip reason                                                               | t
+  82 | complete celebration eligible with safe copy                                           | t
+  83 | undo before celebration send rechecks done count                                       | t
+  84 | undone celebration skip reason                                                         | t
+  85 | abandoned dispatch fixture crossed actual send barrier                                 | t
+  86 | expired unstarted lease reclaimed, future work not claimed                             | t
+  87 | recovered claim has new ownership and lease                                            | t
+  88 | recovered work rejects stale claimant                                                  | t
+  89 | abandoned started dispatch finalizes uncertain without retry                           | t
+  90 | uncertain abandoned claim cannot be reassigned                                         | t
+  91 | expired unstarted occurrence finalized without attempt                                 | t
+  92 | active lease excludes second worker claim                                              | t
+  93 | recovered unstarted work can prepare once                                              | t
+  94 | zero-size claim returns no work                                                        | t
+  95 | worker claim batch capped at eight                                                     | t
+  96 | second worker claims remaining two, no duplicate lease                                 | t
+  97 | all leased work excluded from further claims                                           | t
+  98 | no-recipient complete transition still consumes event                                  | t
+  99 | no-recipient event adds no reservations                                                | t
+ 100 | re-enabled recipients do not receive replayed celebration                              | t
+(100 rows)
+
+ assertions | passed | failed 
+------------+--------+--------
+        100 |    100 |      0
+(1 row)
+
+DO
+CREATE TABLE
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+DO
+WARNING:  Notification rule 8e42b5fa-6d4d-4d6d-ba9a-3b71dbabdd07 skipped: invalid_time_zone
+DO
+WARNING:  REQUIRED BEHAVIOR FAIL: out-of-range rule date is rejected without a receipt: {"id": "36e2d215-4aa3-47d8-b480-00156cec5b89", "revision": 26}
+WARNING:  REQUIRED BEHAVIOR FAIL: legacy date remains readable for repair without an out-of-range next send: legacy rule and overview
+WARNING:  REQUIRED BEHAVIOR FAIL: inactive Disable push target is definitively rejected without writes: {"error": "forbidden"}
+DO
+                                     name                                     | passed |                                                                                                                                                                                                                       observed                                                                                                                                                                                                                       
+------------------------------------------------------------------------------+--------+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ admin creates template through RPC                                           | t      | template persisted
+ admin creates disabled 21:00 rule through RPC                                | t      | rule persisted
+ draft template preview renders confirmed counts                              | t      | {"body": "Remaining 0", "title": "Hello QA child", "reason": null, "nextOccurrence": null}
+ config read returns created rule                                             | t      | created rule in authorized config
+ draft preview explains disabled rule                                         | t      | {"body": "Changed celebration", "title": "Hello QA child", "reason": "schedule_disabled", "nextOccurrence": null}
+ test request reserves once and exact retry returns same id                   | t      | {"id": "e3caed3e-10d3-42b3-9e6c-e2a642e5f637"}
+ history combines inclusive dates status device and type filters              | t      | {"rows": [{"id": "e3caed3e-10d3-42b3-9e6c-e2a642e5f637", "body": null, "name": "QA management", "type": "test", "title": null, "reason": null, "status": "scheduled", "attempts": 0, "deviceName": "QA 1", "executedAt": null, "scheduledAt": "2026-12-11T11:10:51.254094+00:00"}], "devices": [{"id": "4670bc90-9343-493b-bd18-9596856480d2", "name": "QA 1"}, {"id": "30c6a2b6-5bdf-4b41-a903-47d36fda3cbd", "name": "QA 2"}], "nextCursor": null}
+ test request rate limit enforced                                             | t      | {"error": "rate_limited"}
+ filtered skipped history exposes reasons                                     | t      | all returned skipped rows have reasons
+ revoked recipient rejected without reserving or auditing a test              | t      | {"error": "device_unauthorized"}
+ exact retry still finds a committed test after recipient revocation          | t      | {"id": "e3caed3e-10d3-42b3-9e6c-e2a642e5f637"}
+ administrator authorization still required to replay a committed test        | t      | {"error": "forbidden"}
+ history rejects invalid date and preview rejects unknown variable            | t      | {"error": "invalid_input"}{"error": "invalid_input"}
+ admin edits template through RPC                                             | t      | updated copy persisted
+ admin deletes rule through RPC                                               | t      | soft deleted and disabled
+ invalid legacy zone must not abort valid-rule enqueue                        | t      | enqueue completed
+ valid due rule must enqueue despite invalid legacy rule                      | t      | valid due recipient reservations=2
+ existing queued reservation survives malformed-rule enqueue                  | t      | existing queued reservation remains unfinalized/unclaimed
+ queued malformed rule is isolated during prepare                             | t      | no delivery payload
+ queued malformed rule has an explicit reason                                 | t      | skipped / invalid_time_zone / no attempts
+ existing queued work remains sendable after malformed-rule enqueue           | t      | claim and prepare returned a payload
+ admin can repair the legacy zone                                             | t      | saveRule updated the legacy row
+ enabling rule must not backfill slot before version activation               | t      | pre-activation reservations at current version=0
+ updating enabled rule must not backfill slot before version activation       | t      | pre-activation reservations at current version=0
+ editing a template must not backfill a slot for the new rule version         | t      | no current-version reservations
+ disabling rule cancels unsent reservation with reason                        | t      | immediately after RPC: status=cancelled reason=schedule_disabled finalized=t
+ disable preserves in-flight dispatch                                         | t      | dispatch barrier remains and claim is open
+ acceptance after disable remains sent                                        | t      | provider acceptance recorded
+ confirmed rejection after disable cannot reschedule                          | t      | cancelled with no retry
+ re-enabling a rule cannot reschedule a rejected attempt from the old version | t      | cancelled with no retry
+ deleting rule cancels unsent reservation with reason                         | t      | immediately after RPC: status=cancelled reason=schedule_deleted finalized=t
+ abandoned dispatch after delete is recorded as uncertain                     | t      | recovery recorded an uncertain outcome
+ stale DevicePush permission sync must preserve admin opt-out                 | t      | read {"enabled": true, "permission": "granted", "subscribed": true}; admin disabled; permission-only sync returned {"enabled": false, "permission": "default", "subscribed": false}
+ cached clients cannot call the old combined push endpoint                    | t      | legacy RPC signature retired
+ out-of-range rule date is rejected without a receipt                         | f      | {"id": "36e2d215-4aa3-47d8-b480-00156cec5b89", "revision": 26}
+ legacy date remains readable for repair without an out-of-range next send    | f      | legacy rule and overview
+ legacy rule date can be repaired through the normal write                    | t      | {"id": "b180374d-4d77-40bf-806a-a5fc2ff6765e", "revision": 27}
+ committed Disable push replays after target becomes inactive                 | t      | {"id": "30c6a2b6-5bdf-4b41-a903-47d36fda3cbd", "revision": 28}
+ inactive Disable push target is definitively rejected without writes         | f      | {"error": "forbidden"}
+ missing admin authority still denies Disable push                            | t      | {"error": "forbidden"}
+(40 rows)
+
+ required_assertions | passed | failed 
+---------------------+--------+--------
+                  40 |     37 |      3
+(1 row)
+
+ROLLBACK
+ERROR:  Required notification behavior failures reproduced; all test writes already rolled back
+CONTEXT:  PL/pgSQL function inline_code_block line 1 at RAISE

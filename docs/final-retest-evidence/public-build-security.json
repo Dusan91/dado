@@ -1,0 +1,7 @@
+{
+  "tested_at": "2026-12-11T11:13:21.240590+00:00",
+  "scope": "Fresh isolated public build; pattern-only defensive scan, no secret retrieval or exhaustive credential comparison",
+  "files_scanned": 18,
+  "matches": [],
+  "passed": true
+}
